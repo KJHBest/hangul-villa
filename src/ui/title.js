@@ -5,6 +5,7 @@
 //   createTitle({ root, levels, progress, lessonId(index) -> id }) ->
 //     { show(continueIndex), hide(), visible, onPick(fn(lessonIndex)), onPlayground(fn) }
 import { glyphSvg } from './glyphSvg.js';
+import { WORD_ORDER } from '../data/words.js';
 import { installHint, promptInstall, dismissInstall, onInstallChange, SHARE_SVG } from './install.js';
 
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
@@ -36,7 +37,10 @@ export function createTitle({ root = document.body, levels, progress, lessonId }
     const grid = wrap.querySelector('.title-levels');
     for (const L of levels) {
       let mark = '';
-      if (L.review) {
+      if (L.words) {
+        const learned = WORD_ORDER.filter((id) => progress.card(`word:${id}`).box >= 2).length;
+        mark = `<span class="level-count">익힌 낱말 ${learned} / ${WORD_ORDER.length}</span>`;
+      } else if (L.review) {
         const n = Object.keys(data.stars).filter((k) => /^r\d+$/.test(k)).length;
         mark = n ? `<span class="level-count">${n}판 했어요</span>` : '';
       } else {

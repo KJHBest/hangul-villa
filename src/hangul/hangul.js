@@ -98,3 +98,49 @@ export function nameOf(ch) {
   if (VOWELS[ch]) return soundOf(ch);
   return null;
 }
+
+// ---------------------------------------------------------------- 낱말 고르기를 돕는 판정 (docs/02-curriculum.md 3절)
+const BASIC_V = 'ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ';
+const BASIC_C = 'ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ';
+/** 받침의 대표 소리 (ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ) */
+const REP = { 'ㄱ': 'ㄱ', 'ㄲ': 'ㄱ', 'ㅋ': 'ㄱ', 'ㄳ': 'ㄱ', 'ㄺ': 'ㄱ', 'ㄴ': 'ㄴ', 'ㄵ': 'ㄴ', 'ㄶ': 'ㄴ', 'ㄷ': 'ㄷ', 'ㅅ': 'ㄷ', 'ㅆ': 'ㄷ', 'ㅈ': 'ㄷ', 'ㅊ': 'ㄷ', 'ㅌ': 'ㄷ', 'ㅎ': 'ㄷ',
+  'ㄹ': 'ㄹ', 'ㄼ': 'ㄹ', 'ㄽ': 'ㄹ', 'ㄾ': 'ㄹ', 'ㅀ': 'ㄹ', 'ㄻ': 'ㅁ', 'ㅁ': 'ㅁ', 'ㅂ': 'ㅂ', 'ㅍ': 'ㅂ', 'ㅄ': 'ㅂ', 'ㄿ': 'ㅂ', 'ㅇ': 'ㅇ' };
+
+/**
+ * 낱말의 단계: 1 받침 없음 (기본 모음과 기본 자음만) · 2 받침 있음 (받침 하나, 기본 모음) · 3 그 밖 (ㅐ ㅔ ㅘ 같은 모음, 쌍자음, 겹받침)
+ */
+export function wordLevel(text) {
+  let level = 1;
+  for (const ch of text) {
+    const d = decompose(ch);
+    if (!d) continue;
+    if (!BASIC_V.includes(d.jung) || !BASIC_C.includes(d.cho)) return 3;
+    if (d.jong) { if (!BASIC_C.includes(d.jong)) return 3; level = 2; }
+  }
+  return level;
+}
+
+/**
+ * 읽을 때 소리가 바뀌는 곳 (규칙으로 알 수 있는 것만): [{ at, rule, hint }]. 비어 있으면 적힌 대로 읽힌다.
+ * 연음(거북이 → 거부기), 된소리(책상 → 책쌍), 비음화(국물 → 궁물), 유음화(신라 → 실라), ㄹ의 비음화(공룡 → 공뇽),
+ * 거센소리(좋다 → 조타), ㄴ+ㅎ(인형 → 이녕).
+ * 사이시옷처럼 규칙으로 알 수 없는 된소리(물고기 → 물꼬기, 눈사람 → 눈싸람)는 잡지 못한다: 낱말표를 사람이 본다.
+ */
+export function soundChanges(text) {
+  const syl = [...text].map((ch) => decompose(ch)).filter(Boolean);
+  const out = [];
+  for (let i = 0; i + 1 < syl.length; i++) {
+    const j = syl[i].jong, c = syl[i + 1].cho, r = REP[j] || '';
+    const at = `${text[i]}${text[i + 1]}`;
+    if (!j) continue;
+    if (c === 'ㅇ' && j !== 'ㅇ') out.push({ at, rule: '연음', hint: '받침이 다음 글자로 넘어가 읽힌다' });
+    else if ('ㄱㄷㅂ'.includes(r) && 'ㄱㄷㅂㅅㅈ'.includes(c)) out.push({ at, rule: '된소리', hint: `${c} 가 된소리로 읽힌다` });
+    else if ('ㄱㄷㅂ'.includes(r) && 'ㄴㅁ'.includes(c)) out.push({ at, rule: '비음화', hint: '받침이 ㅇ·ㄴ·ㅁ 으로 읽힌다' });
+    else if ((j === 'ㄴ' && c === 'ㄹ') || (r === 'ㄹ' && c === 'ㄴ')) out.push({ at, rule: '유음화', hint: 'ㄴ 이 ㄹ 로 읽힌다' });
+    else if ('ㅁㅇ'.includes(r) && c === 'ㄹ') out.push({ at, rule: 'ㄹ의 비음화', hint: 'ㄹ 이 ㄴ 으로 읽힌다' });
+    else if ((j === 'ㅎ' || j === 'ㄶ' || j === 'ㅀ') && 'ㄱㄷㅈㅅ'.includes(c)) out.push({ at, rule: '거센소리', hint: 'ㅎ 과 만나 거센소리가 된다' });
+    else if ('ㄱㄷㅂ'.includes(r) && c === 'ㅎ') out.push({ at, rule: '거센소리', hint: 'ㅎ 과 만나 거센소리가 된다' });
+    else if ('ㄴㅁㄹㅇ'.includes(r) && c === 'ㅎ') out.push({ at, rule: 'ㅎ 약화', hint: 'ㅎ 이 약해져 거의 들리지 않는다' });
+  }
+  return out;
+}

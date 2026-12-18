@@ -47,20 +47,9 @@ export const POMU = {
   yum: '맛있다!',
 };
 
-/**
- * 낱말. 지금 범위의 자모(ㄱ ㄴ ㄷ ㄹ ㅁ ㅇ + ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ)만으로 적히고, 읽을 때 소리가 바뀌지 않는 것만.
- * model = words/models.js 의 모델 이름.  after = 완성했을 때 또박이의 한마디 (음성 id: word/<id>/after).
- */
-export const WORDS = {
-  namu: { text: '나무', model: 'tree', after: '나무가 쑥쑥 자라요.' },
-  ori: { text: '오리', model: 'duck', after: '오리가 꽥꽥 울어요.' },
-  mu: { text: '무', model: 'radish', after: '무가 아삭아삭해요.' },
-  oi: { text: '오이', model: 'cucumber', after: '오이는 길쭉해요.' },
-  goguma: { text: '고구마', model: 'sweetPotato', after: '고구마가 달콤해요.' },
-  geomi: { text: '거미', model: 'spider', after: '거미가 줄을 타요.' },
-  gogi: { text: '고기', model: 'meat', after: '고기가 지글지글 익어요.' },
-  gudu: { text: '구두', model: 'shoe', after: '구두가 반짝반짝해요.' },
-};
+/** 낱말표는 words.js 에 있다 (140개 넘게). 여기서도 꺼내 쓸 수 있게 다시 내보낸다. */
+export { WORDS, WORD_ORDER } from './words.js';
+import { WORD_ORDER } from './words.js';
 
 /**
  * 판 (한 판 = 문제 여러 개 + 꿀꺽 타임). 처음 다섯 판은 손으로 짰고, 그 뒤는 lesson/planner.js 가 진도를 보고 만든다.
@@ -111,10 +100,20 @@ export const LESSONS = [
  * 한 수준을 끝내면 다음 판으로 이어진다 (모음 → 자음 → 만들기 → 이름 → 골고루). 골고루는 진도를 보고 만든 복습 판이다.
  * show = 카드에 크게 그리는 글자 (글을 못 읽어도 알아보게), note = 보호자가 읽는 설명.
  */
+// 손으로 짠 판 다음은 낱말 판이다: 판마다 새 낱말 NEW_WORDS 개 + 복습 1개 (lesson/planner.js). 손으로 짠 판이 쓴 낱말은 다시 내지 않는다.
+export const NEW_WORDS = 3;
+const FIXED_WORDS = new Set(LESSONS.flatMap((l) => l.problems.filter((p) => p.type === 'name').map((p) => p.word)));
+/** 낱말 판에서 새로 가르칠 낱말의 차례 (쉬운 것부터) */
+export const TEACH_WORDS = WORD_ORDER.filter((id) => !FIXED_WORDS.has(id));
+export const WORD_LESSONS = Math.ceil(TEACH_WORDS.length / NEW_WORDS);
+/** 판 번호: 0 … LESSONS.length-1 손으로 짠 판, 그다음 WORD_LESSONS 개 낱말 판, 그 뒤는 골고루(복습) */
+export const FIRST_WORD_LESSON = LESSONS.length;
+export const FIRST_REVIEW = LESSONS.length + WORD_LESSONS;
+
 export const LEVELS = [
   { id: 'vowel', name: '모음 친구', show: ['ㅏ', 'ㅗ'], note: 'ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ', lessons: [0, 1], tint: '#ffe3ec' },
   { id: 'cons', name: '자음 친구', show: ['ㄱ', 'ㄴ'], note: 'ㄱ ㄴ ㄷ ㄹ ㅁ', lessons: [2], tint: '#e1eeff' },
   { id: 'blend', name: '글자 만들기', show: ['가'], note: 'ㄱ + ㅏ → 가', lessons: [3], tint: '#fff1cf' },
-  { id: 'word', name: '이름 찾기', show: ['나', '무'], note: '나무 · 오리 · 고구마', lessons: [4], tint: '#e2f5dc' },
-  { id: 'mix', name: '골고루', show: ['고', 'ㅓ'], note: '배운 것을 섞어서 복습', lessons: [5], tint: '#ece4ff', review: true },
+  { id: 'word', name: '이름 찾기', show: ['나', '무'], note: `낱말 ${WORD_ORDER.length}개`, lessons: [4], tint: '#e2f5dc', words: true },
+  { id: 'mix', name: '골고루', show: ['고', 'ㅓ'], note: '배운 것을 섞어서 복습', lessons: [FIRST_REVIEW], tint: '#ece4ff', review: true },
 ];

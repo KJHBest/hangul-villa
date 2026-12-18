@@ -1,7 +1,10 @@
 // 뿅! 한글빌라 — 다음 판을 고른다.  [lesson]
-// 처음 다섯 판은 손으로 짠 것(data/content.js LESSONS)을 차례로, 그 뒤는 진도(상자)를 보고 덜 익은 것 위주로 만든다.
+// 판 번호에 따라:
+//   0 … 4            손으로 짠 판 (data/content.js LESSONS)
+//   5 … 5+낱말판-1   낱말 판: 쉬운 낱말부터 새 낱말 3개 + 이미 배운 낱말 중 가장 덜 익은 것 1개 (이름 돌려주기)
+//   그 뒤            골고루: 진도(상자)를 보고 덜 익은 자모·음절·낱말 위주로
 //   createPlanner({ progress, rnd }) -> { lesson(index) -> { id, problems } , count }
-import { LESSONS, PLAYGROUND, WORDS } from '../data/content.js';
+import { LESSONS, PLAYGROUND, WORDS, TEACH_WORDS, NEW_WORDS, WORD_LESSONS, FIRST_WORD_LESSON, FIRST_REVIEW } from '../data/content.js';
 import { compose, decompose } from '../hangul/hangul.js';
 
 // 헷갈리는 짝: 익숙해진 뒤에는 일부러 함께 낸다
@@ -37,8 +40,33 @@ export function createPlanner({ progress, rnd = Math.random } = {}) {
     return { id: `r${index}`, problems };
   }
 
+  // 낱말의 음절 모두 (방해 글자를 고르는 곳)
+  const SYL = [...new Set(Object.values(WORDS).flatMap((w) => [...w.text]))];
+  /** 헷갈리는 방해 음절: 정답 음절과 자음이나 모음이 같은 것 (나비 -> 너, 바 …). 없으면 아무 음절. */
+  function distract(id, n) {
+    const text = [...WORDS[id].text], parts = text.map(decompose);
+    const near = SYL.filter((s) => !text.includes(s) && parts.some((p) => { const d = decompose(s); return d.cho === p.cho || d.jung === p.jung; }));
+    const out = others(near, [], n);
+    return out.length >= n ? out : [...out, ...others(SYL, [...text, ...out], n - out.length)];
+  }
+  const nameProblem = (id, cue) => ({ type: 'name', word: id, others: distract(id, [...WORDS[id].text].length >= 3 ? 1 : 2), cue });
+  const cueFor = (id) => (progress.card(`word:${id}`).box < 2 ? 'show' : 'listen');
+
+  function wordLesson(k) {
+    const fresh = TEACH_WORDS.slice(k * NEW_WORDS, (k + 1) * NEW_WORDS);
+    const seen = [...LESSONS.flatMap((l) => l.problems.filter((p) => p.type === 'name').map((p) => p.word)), ...TEACH_WORDS.slice(0, k * NEW_WORDS)];
+    // 덜 익은 정도가 같으면 무작위로 (먼저 섞고, 상자 순으로 안정 정렬)
+    const pool = seen.map((id) => `word:${id}`).sort(() => rnd() - 0.5);
+    const again = pool.length ? progress.weakest(pool, 1).map((key) => key.slice(5)) : [];
+    return { id: `n${k + 1}`, problems: [...fresh.map((id) => nameProblem(id, cueFor(id))), ...again.map((id) => nameProblem(id, 'listen'))] };
+  }
+
   return {
-    count: LESSONS.length,
-    lesson(index) { return index < LESSONS.length ? LESSONS[index] : review(index); },
+    count: FIRST_REVIEW,
+    lesson(index) {
+      if (index < LESSONS.length) return LESSONS[index];
+      if (index < FIRST_WORD_LESSON + WORD_LESSONS) return wordLesson(index - FIRST_WORD_LESSON);
+      return review(index);
+    },
   };
 }

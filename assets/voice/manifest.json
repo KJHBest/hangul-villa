@@ -537,7 +537,7 @@
   },
   "word/geomi": {
    "text": "거미",
-   "seconds": 0.65,
+   "seconds": 0.74,
    "voice": "dad-yo"
   },
   "word/gogi": {
@@ -547,7 +547,7 @@
   },
   "word/gudu": {
    "text": "구두",
-   "seconds": 0.7,
+   "seconds": 0.53,
    "voice": "dad-yo"
   },
   "word/goguma": {
@@ -714,8 +714,1958 @@
    "text": "어떤 놀이를 할까요?",
    "seconds": 1.11,
    "voice": "dad-yo"
+  },
+  "syl/BE44": {
+   "text": "비",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/C0AC": {
+   "text": "사",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/C790": {
+   "text": "자",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/BC14": {
+   "text": "바",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/C9C0": {
+   "text": "지",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C720": {
+   "text": "유",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/D3EC": {
+   "text": "포",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "syl/D1A0": {
+   "text": "토",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/CC28": {
+   "text": "차",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/D558": {
+   "text": "하",
+   "seconds": 0.52,
+   "voice": "dad-yo"
+  },
+  "syl/C5EC": {
+   "text": "여",
+   "seconds": 0.42,
+   "voice": "dad-yo"
+  },
+  "word/so": {
+   "text": "소",
+   "seconds": 0.61,
+   "voice": "dad-yo"
+  },
+  "syl/C18C": {
+   "text": "소",
+   "seconds": 0.62,
+   "voice": "dad-yo"
+  },
+  "syl/CFE0": {
+   "text": "쿠",
+   "seconds": 0.62,
+   "voice": "dad-yo"
+  },
+  "syl/D0A4": {
+   "text": "키",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "syl/D53C": {
+   "text": "피",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "syl/CE58": {
+   "text": "치",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C988": {
+   "text": "즈",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "syl/D734": {
+   "text": "휴",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/CD94": {
+   "text": "추",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "word/pa": {
+   "text": "파",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/D30C": {
+   "text": "파",
+   "seconds": 0.41,
+   "voice": "dad-yo"
+  },
+  "syl/BD80": {
+   "text": "부",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/D0C0": {
+   "text": "타",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/D638": {
+   "text": "호",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/D06C": {
+   "text": "크",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "syl/C694": {
+   "text": "요",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "syl/C870": {
+   "text": "조",
+   "seconds": 0.58,
+   "voice": "dad-yo"
+  },
+  "word/bi": {
+   "text": "비",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "word/gom": {
+   "text": "곰",
+   "seconds": 0.52,
+   "voice": "dad-yo"
+  },
+  "syl/ACF0": {
+   "text": "곰",
+   "seconds": 0.48,
+   "voice": "dad-yo"
+  },
+  "word/gong": {
+   "text": "공",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "syl/ACF5": {
+   "text": "공",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "word/dal": {
+   "text": "달",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "syl/B2EC": {
+   "text": "달",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "word/byeol": {
+   "text": "별",
+   "seconds": 0.56,
+   "voice": "dad-yo"
+  },
+  "syl/BCC4": {
+   "text": "별",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "word/san": {
+   "text": "산",
+   "seconds": 0.61,
+   "voice": "dad-yo"
+  },
+  "syl/C0B0": {
+   "text": "산",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "word/gam": {
+   "text": "감",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/AC10": {
+   "text": "감",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "word/bam": {
+   "text": "밤",
+   "seconds": 0.52,
+   "voice": "dad-yo"
+  },
+  "syl/BC24": {
+   "text": "밤",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "word/bap": {
+   "text": "밥",
+   "seconds": 0.33,
+   "voice": "dad-yo"
+  },
+  "syl/BC25": {
+   "text": "밥",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "word/keop": {
+   "text": "컵",
+   "seconds": 0.38,
+   "voice": "dad-yo"
+  },
+  "syl/CEF5": {
+   "text": "컵",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "word/mun": {
+   "text": "문",
+   "seconds": 0.52,
+   "voice": "dad-yo"
+  },
+  "syl/BB38": {
+   "text": "문",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "word/buk": {
+   "text": "북",
+   "seconds": 0.34,
+   "voice": "dad-yo"
+  },
+  "syl/BD81": {
+   "text": "북",
+   "seconds": 0.27,
+   "voice": "dad-yo"
+  },
+  "word/jong": {
+   "text": "종",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "syl/C885": {
+   "text": "종",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "word/yang": {
+   "text": "양",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "syl/C591": {
+   "text": "양",
+   "seconds": 0.57,
+   "voice": "dad-yo"
+  },
+  "word/mal": {
+   "text": "말",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/B9D0": {
+   "text": "말",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "word/gyul": {
+   "text": "귤",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/ADE4": {
+   "text": "귤",
+   "seconds": 0.58,
+   "voice": "dad-yo"
+  },
+  "word/ot": {
+   "text": "옷",
+   "seconds": 0.33,
+   "voice": "dad-yo"
+  },
+  "syl/C637": {
+   "text": "옷",
+   "seconds": 0.34,
+   "voice": "dad-yo"
+  },
+  "word/ip": {
+   "text": "잎",
+   "seconds": 0.3,
+   "voice": "dad-yo"
+  },
+  "syl/C78E": {
+   "text": "잎",
+   "seconds": 0.26,
+   "voice": "dad-yo"
+  },
+  "word/dol": {
+   "text": "돌",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/B3CC": {
+   "text": "돌",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/yeon": {
+   "text": "연",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/C5F0": {
+   "text": "연",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/B984": {
+   "text": "름",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/C6B8": {
+   "text": "울",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C2E0": {
+   "text": "신",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/BC1C": {
+   "text": "발",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "syl/BC29": {
+   "text": "방",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "syl/D0D5": {
+   "text": "탕",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C218": {
+   "text": "수",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "syl/AC74": {
+   "text": "건",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/BD88": {
+   "text": "불",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C0C1": {
+   "text": "상",
+   "seconds": 0.63,
+   "voice": "dad-yo"
+  },
+  "syl/BA74": {
+   "text": "면",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/B9B0": {
+   "text": "린",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/D310": {
+   "text": "판",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "syl/B099": {
+   "text": "낙",
+   "seconds": 0.37,
+   "voice": "dad-yo"
+  },
+  "syl/BC15": {
+   "text": "박",
+   "seconds": 0.37,
+   "voice": "dad-yo"
+  },
+  "syl/B2F9": {
+   "text": "당",
+   "seconds": 0.41,
+   "voice": "dad-yo"
+  },
+  "syl/ADFC": {
+   "text": "근",
+   "seconds": 0.42,
+   "voice": "dad-yo"
+  },
+  "syl/B298": {
+   "text": "늘",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/BC84": {
+   "text": "버",
+   "seconds": 0.43,
+   "voice": "dad-yo"
+  },
+  "syl/C12F": {
+   "text": "섯",
+   "seconds": 0.41,
+   "voice": "dad-yo"
+  },
+  "syl/B9CC": {
+   "text": "만",
+   "seconds": 0.48,
+   "voice": "dad-yo"
+  },
+  "syl/AC40": {
+   "text": "걀",
+   "seconds": 0.57,
+   "voice": "dad-yo"
+  },
+  "syl/B11B": {
+   "text": "넛",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "syl/D544": {
+   "text": "필",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "syl/D48D": {
+   "text": "풍",
+   "seconds": 0.43,
+   "voice": "dad-yo"
+  },
+  "syl/C120": {
+   "text": "선",
+   "seconds": 0.57,
+   "voice": "dad-yo"
+  },
+  "syl/C548": {
+   "text": "안",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/ACBD": {
+   "text": "경",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/BC18": {
+   "text": "반",
+   "seconds": 0.42,
+   "voice": "dad-yo"
+  },
+  "syl/BD07": {
+   "text": "봇",
+   "seconds": 0.34,
+   "voice": "dad-yo"
+  },
+  "syl/D2B8": {
+   "text": "트",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/B7ED": {
+   "text": "럭",
+   "seconds": 0.38,
+   "voice": "dad-yo"
+  },
+  "syl/B3D9": {
+   "text": "동",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/C804": {
+   "text": "전",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "syl/B2E8": {
+   "text": "단",
+   "seconds": 0.48,
+   "voice": "dad-yo"
+  },
+  "syl/B987": {
+   "text": "릇",
+   "seconds": 0.36,
+   "voice": "dad-yo"
+  },
+  "syl/D31D": {
+   "text": "팝",
+   "seconds": 0.32,
+   "voice": "dad-yo"
+  },
+  "syl/CF58": {
+   "text": "콘",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "syl/BE14": {
+   "text": "블",
+   "seconds": 0.42,
+   "voice": "dad-yo"
+  },
+  "syl/B85D": {
+   "text": "록",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "syl/C57D": {
+   "text": "약",
+   "seconds": 0.38,
+   "voice": "dad-yo"
+  },
+  "syl/CD08": {
+   "text": "초",
+   "seconds": 0.62,
+   "voice": "dad-yo"
+  },
+  "syl/CF5C": {
+   "text": "콜",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/B9BF": {
+   "text": "릿",
+   "seconds": 0.38,
+   "voice": "dad-yo"
+  },
+  "syl/AC15": {
+   "text": "강",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "syl/C5C9": {
+   "text": "엉",
+   "seconds": 0.65,
+   "voice": "dad-yo"
+  },
+  "syl/BCD1": {
+   "text": "병",
+   "seconds": 0.52,
+   "voice": "dad-yo"
+  },
+  "syl/C9D5": {
+   "text": "징",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/CEE8": {
+   "text": "컨",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/B07C": {
+   "text": "끼",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/ACFC": {
+   "text": "과",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "word/hae": {
+   "text": "해",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "syl/D574": {
+   "text": "해",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "word/bae": {
+   "text": "배",
+   "seconds": 0.47,
+   "voice": "dad-yo"
+  },
+  "syl/BC30": {
+   "text": "배",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "word/chaek": {
+   "text": "책",
+   "seconds": 0.36,
+   "voice": "dad-yo"
+  },
+  "syl/CC45": {
+   "text": "책",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "word/kkot": {
+   "text": "꽃",
+   "seconds": 0.31,
+   "voice": "dad-yo"
+  },
+  "syl/AF43": {
+   "text": "꽃",
+   "seconds": 0.3,
+   "voice": "dad-yo"
+  },
+  "word/ppang": {
+   "text": "빵",
+   "seconds": 0.45,
+   "voice": "dad-yo"
+  },
+  "syl/BE75": {
+   "text": "빵",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "syl/C758": {
+   "text": "의",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/C704": {
+   "text": "위",
+   "seconds": 0.5,
+   "voice": "dad-yo"
+  },
+  "syl/B798": {
+   "text": "래",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/B3FC": {
+   "text": "돼",
+   "seconds": 0.4,
+   "voice": "dad-yo"
+  },
+  "syl/B538": {
+   "text": "딸",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "syl/C2DC": {
+   "text": "시",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/ACC4": {
+   "text": "계",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "syl/CE68": {
+   "text": "침",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/B300": {
+   "text": "대",
+   "seconds": 0.46,
+   "voice": "dad-yo"
+  },
+  "syl/C824": {
+   "text": "젤",
+   "seconds": 0.6,
+   "voice": "dad-yo"
+  },
+  "syl/B808": {
+   "text": "레",
+   "seconds": 0.51,
+   "voice": "dad-yo"
+  },
+  "syl/C6A9": {
+   "text": "용",
+   "seconds": 0.57,
+   "voice": "dad-yo"
+  },
+  "syl/CF54": {
+   "text": "코",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "syl/D3AD": {
+   "text": "펭",
+   "seconds": 0.58,
+   "voice": "dad-yo"
+  },
+  "syl/ADC4": {
+   "text": "귄",
+   "seconds": 0.56,
+   "voice": "dad-yo"
+  },
+  "syl/AC1C": {
+   "text": "개",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "syl/C8FC": {
+   "text": "주",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "syl/CF00": {
+   "text": "케",
+   "seconds": 0.37,
+   "voice": "dad-yo"
+  },
+  "syl/D589": {
+   "text": "행",
+   "seconds": 0.57,
+   "voice": "dad-yo"
+  },
+  "syl/CF13": {
+   "text": "켓",
+   "seconds": 0.35,
+   "voice": "dad-yo"
+  },
+  "syl/C655": {
+   "text": "왕",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "syl/AD00": {
+   "text": "관",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "syl/D33D": {
+   "text": "팽",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "word/nabi": {
+   "text": "나비",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/saja": {
+   "text": "사자",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/moja": {
+   "text": "모자",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/baji": {
+   "text": "바지",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/uyu": {
+   "text": "우유",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/podo": {
+   "text": "포도",
+   "seconds": 0.53,
+   "voice": "dad-yo"
+  },
+  "word/gicha": {
+   "text": "기차",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "word/hama": {
+   "text": "하마",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "word/yeou": {
+   "text": "여우",
+   "seconds": 0.72,
+   "voice": "dad-yo"
+  },
+  "word/kuki": {
+   "text": "쿠키",
+   "seconds": 0.72,
+   "voice": "dad-yo"
+  },
+  "word/pija": {
+   "text": "피자",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "word/chijeu": {
+   "text": "치즈",
+   "seconds": 0.81,
+   "voice": "dad-yo"
+  },
+  "word/hyuji": {
+   "text": "휴지",
+   "seconds": 0.78,
+   "voice": "dad-yo"
+  },
+  "word/jadu": {
+   "text": "자두",
+   "seconds": 0.73,
+   "voice": "dad-yo"
+  },
+  "word/gaji": {
+   "text": "가지",
+   "seconds": 0.73,
+   "voice": "dad-yo"
+  },
+  "word/gochu": {
+   "text": "고추",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/dubu": {
+   "text": "두부",
+   "seconds": 0.75,
+   "voice": "dad-yo"
+  },
+  "word/gita": {
+   "text": "기타",
+   "seconds": 0.72,
+   "voice": "dad-yo"
+  },
+  "word/jigu": {
+   "text": "지구",
+   "seconds": 0.78,
+   "voice": "dad-yo"
+  },
+  "word/hodu": {
+   "text": "호두",
+   "seconds": 0.56,
+   "voice": "dad-yo"
+  },
+  "word/binu": {
+   "text": "비누",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/pokeu": {
+   "text": "포크",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/chima": {
+   "text": "치마",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/yoyo": {
+   "text": "요요",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/tajo": {
+   "text": "타조",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/gureum": {
+   "text": "구름",
+   "seconds": 0.72,
+   "voice": "dad-yo"
+  },
+  "word/usan": {
+   "text": "우산",
+   "seconds": 0.58,
+   "voice": "dad-yo"
+  },
+  "word/geoul": {
+   "text": "거울",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/sinbal": {
+   "text": "신발",
+   "seconds": 0.75,
+   "voice": "dad-yo"
+  },
+  "word/yangmal": {
+   "text": "양말",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "word/gabang": {
+   "text": "가방",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/satang": {
+   "text": "사탕",
+   "seconds": 0.75,
+   "voice": "dad-yo"
+  },
+  "word/sugeon": {
+   "text": "수건",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/ibul": {
+   "text": "이불",
+   "seconds": 0.55,
+   "voice": "dad-yo"
+  },
+  "word/sangja": {
+   "text": "상자",
+   "seconds": 0.83,
+   "voice": "dad-yo"
+  },
+  "word/jongi": {
+   "text": "종이",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/ramyeon": {
+   "text": "라면",
+   "seconds": 0.56,
+   "voice": "dad-yo"
+  },
+  "word/girin": {
+   "text": "기린",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "word/panda": {
+   "text": "판다",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/nakta": {
+   "text": "낙타",
+   "seconds": 0.73,
+   "voice": "dad-yo"
+  },
+  "word/subak": {
+   "text": "수박",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "word/danggeun": {
+   "text": "당근",
+   "seconds": 0.81,
+   "voice": "dad-yo"
+  },
+  "word/gamja": {
+   "text": "감자",
+   "seconds": 0.63,
+   "voice": "dad-yo"
+  },
+  "word/yangpa": {
+   "text": "양파",
+   "seconds": 0.64,
+   "voice": "dad-yo"
+  },
+  "word/hobak": {
+   "text": "호박",
+   "seconds": 0.39,
+   "voice": "dad-yo"
+  },
+  "word/maneul": {
+   "text": "마늘",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/beoseot": {
+   "text": "버섯",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "word/mandu": {
+   "text": "만두",
+   "seconds": 0.85,
+   "voice": "dad-yo"
+  },
+  "word/dalgyal": {
+   "text": "달걀",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/doneot": {
+   "text": "도넛",
+   "seconds": 0.54,
+   "voice": "dad-yo"
+  },
+  "word/yeonpil": {
+   "text": "연필",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/pungseon": {
+   "text": "풍선",
+   "seconds": 0.65,
+   "voice": "dad-yo"
+  },
+  "word/angyeong": {
+   "text": "안경",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/banji": {
+   "text": "반지",
+   "seconds": 0.78,
+   "voice": "dad-yo"
+  },
+  "word/robot": {
+   "text": "로봇",
+   "seconds": 0.49,
+   "voice": "dad-yo"
+  },
+  "word/teureok": {
+   "text": "트럭",
+   "seconds": 0.44,
+   "voice": "dad-yo"
+  },
+  "word/dongjeon": {
+   "text": "동전",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/danchu": {
+   "text": "단추",
+   "seconds": 0.81,
+   "voice": "dad-yo"
+  },
+  "word/geureut": {
+   "text": "그릇",
+   "seconds": 0.43,
+   "voice": "dad-yo"
+  },
+  "word/sinmun": {
+   "text": "신문",
+   "seconds": 0.78,
+   "voice": "dad-yo"
+  },
+  "word/papkon": {
+   "text": "팝콘",
+   "seconds": 0.66,
+   "voice": "dad-yo"
+  },
+  "word/beullok": {
+   "text": "블록",
+   "seconds": 0.43,
+   "voice": "dad-yo"
+  },
+  "word/chiyak": {
+   "text": "치약",
+   "seconds": 0.61,
+   "voice": "dad-yo"
+  },
+  "word/sangeo": {
+   "text": "상어",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/tokki": {
+   "text": "토끼",
+   "seconds": 0.63,
+   "voice": "dad-yo"
+  },
+  "word/sagwa": {
+   "text": "사과",
+   "seconds": 0.77,
+   "voice": "dad-yo"
+  },
+  "word/uija": {
+   "text": "의자",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/gawi": {
+   "text": "가위",
+   "seconds": 0.67,
+   "voice": "dad-yo"
+  },
+  "word/gorae": {
+   "text": "고래",
+   "seconds": 0.58,
+   "voice": "dad-yo"
+  },
+  "word/dwaeji": {
+   "text": "돼지",
+   "seconds": 0.72,
+   "voice": "dad-yo"
+  },
+  "word/ttalgi": {
+   "text": "딸기",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/sigye": {
+   "text": "시계",
+   "seconds": 0.74,
+   "voice": "dad-yo"
+  },
+  "word/chimdae": {
+   "text": "침대",
+   "seconds": 0.82,
+   "voice": "dad-yo"
+  },
+  "word/gwaja": {
+   "text": "과자",
+   "seconds": 0.73,
+   "voice": "dad-yo"
+  },
+  "word/jelli": {
+   "text": "젤리",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/penggwin": {
+   "text": "펭귄",
+   "seconds": 0.71,
+   "voice": "dad-yo"
+  },
+  "word/roket": {
+   "text": "로켓",
+   "seconds": 0.59,
+   "voice": "dad-yo"
+  },
+  "word/wanggwan": {
+   "text": "왕관",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/paengi": {
+   "text": "팽이",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/banana": {
+   "text": "바나나",
+   "seconds": 0.79,
+   "voice": "dad-yo"
+  },
+  "word/tomato": {
+   "text": "토마토",
+   "seconds": 0.81,
+   "voice": "dad-yo"
+  },
+  "word/piano": {
+   "text": "피아노",
+   "seconds": 0.75,
+   "voice": "dad-yo"
+  },
+  "word/dotori": {
+   "text": "도토리",
+   "seconds": 0.75,
+   "voice": "dad-yo"
+  },
+  "word/sadari": {
+   "text": "사다리",
+   "seconds": 0.8,
+   "voice": "dad-yo"
+  },
+  "word/neoguri": {
+   "text": "너구리",
+   "seconds": 0.96,
+   "voice": "dad-yo"
+  },
+  "word/baguni": {
+   "text": "바구니",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/chokollit": {
+   "text": "초콜릿",
+   "seconds": 0.7,
+   "voice": "dad-yo"
+  },
+  "word/goyangi": {
+   "text": "고양이",
+   "seconds": 0.89,
+   "voice": "dad-yo"
+  },
+  "word/gangaji": {
+   "text": "강아지",
+   "seconds": 0.88,
+   "voice": "dad-yo"
+  },
+  "word/buheongi": {
+   "text": "부엉이",
+   "seconds": 0.97,
+   "voice": "dad-yo"
+  },
+  "word/byeongari": {
+   "text": "병아리",
+   "seconds": 0.74,
+   "voice": "dad-yo"
+  },
+  "word/ojingeo": {
+   "text": "오징어",
+   "seconds": 0.77,
+   "voice": "dad-yo"
+  },
+  "word/yangdongi": {
+   "text": "양동이",
+   "seconds": 0.93,
+   "voice": "dad-yo"
+  },
+  "word/rimokeon": {
+   "text": "리모컨",
+   "seconds": 0.84,
+   "voice": "dad-yo"
+  },
+  "word/geonjeonji": {
+   "text": "건전지",
+   "seconds": 0.88,
+   "voice": "dad-yo"
+  },
+  "word/jadongcha": {
+   "text": "자동차",
+   "seconds": 0.84,
+   "voice": "dad-yo"
+  },
+  "word/jajeongeo": {
+   "text": "자전거",
+   "seconds": 0.79,
+   "voice": "dad-yo"
+  },
+  "word/keureyong": {
+   "text": "크레용",
+   "seconds": 0.69,
+   "voice": "dad-yo"
+  },
+  "word/kokkiri": {
+   "text": "코끼리",
+   "seconds": 0.88,
+   "voice": "dad-yo"
+  },
+  "word/gaeguri": {
+   "text": "개구리",
+   "seconds": 0.73,
+   "voice": "dad-yo"
+  },
+  "word/jusawi": {
+   "text": "주사위",
+   "seconds": 0.81,
+   "voice": "dad-yo"
+  },
+  "word/keikeu": {
+   "text": "케이크",
+   "seconds": 0.69,
+   "voice": "dad-yo"
+  },
+  "word/mujigae": {
+   "text": "무지개",
+   "seconds": 0.79,
+   "voice": "dad-yo"
+  },
+  "word/bihaenggi": {
+   "text": "비행기",
+   "seconds": 0.95,
+   "voice": "dad-yo"
+  },
+  "word/otobai": {
+   "text": "오토바이",
+   "seconds": 0.76,
+   "voice": "dad-yo"
+  },
+  "word/haebaragi": {
+   "text": "해바라기",
+   "seconds": 0.68,
+   "voice": "dad-yo"
+  },
+  "word/ot/after": {
+   "text": "옷을 입어요.",
+   "seconds": 0.82,
+   "voice": "dad-yo"
+  },
+  "word/chiyak/after": {
+   "text": "치약을 짜요.",
+   "seconds": 0.86,
+   "voice": "dad-yo"
+  },
+  "word/baji/after": {
+   "text": "바지를 입어요.",
+   "seconds": 0.79,
+   "voice": "dad-yo"
+  },
+  "word/gochu/after": {
+   "text": "고추는 매워요.",
+   "seconds": 0.83,
+   "voice": "dad-yo"
+  },
+  "word/san/after": {
+   "text": "산에 올라가요.",
+   "seconds": 0.95,
+   "voice": "dad-yo"
+  },
+  "word/dol/after": {
+   "text": "돌이 단단해요.",
+   "seconds": 0.97,
+   "voice": "dad-yo"
+  },
+  "word/yangmal/after": {
+   "text": "양말을 신어요.",
+   "seconds": 1.12,
+   "voice": "dad-yo"
+  },
+  "word/jongi/after": {
+   "text": "종이를 접어요.",
+   "seconds": 0.86,
+   "voice": "dad-yo"
+  },
+  "word/danchu/after": {
+   "text": "단추를 채워요.",
+   "seconds": 0.86,
+   "voice": "dad-yo"
+  },
+  "word/sinmun/after": {
+   "text": "신문을 펼쳐요.",
+   "seconds": 0.99,
+   "voice": "dad-yo"
+  },
+  "word/uija/after": {
+   "text": "의자에 앉아요.",
+   "seconds": 0.93,
+   "voice": "dad-yo"
+  },
+  "word/tomato/after": {
+   "text": "토마토는 빨개요.",
+   "seconds": 1.35,
+   "voice": "dad-yo"
+  },
+  "word/jadu/after": {
+   "text": "자두가 새콤해요.",
+   "seconds": 1.11,
+   "voice": "dad-yo"
+  },
+  "word/jigu/after": {
+   "text": "지구는 둥글어요.",
+   "seconds": 1.13,
+   "voice": "dad-yo"
+  },
+  "word/baguni/after": {
+   "text": "바구니에 담아요.",
+   "seconds": 1.01,
+   "voice": "dad-yo"
+  },
+  "word/buk/after": {
+   "text": "북을 둥둥 쳐요.",
+   "seconds": 1.02,
+   "voice": "dad-yo"
+  },
+  "word/gyul/after": {
+   "text": "귤 껍질을 까요.",
+   "seconds": 1.1,
+   "voice": "dad-yo"
+  },
+  "word/satang/after": {
+   "text": "사탕이 달콤해요.",
+   "seconds": 1.1,
+   "voice": "dad-yo"
+  },
+  "word/subak/after": {
+   "text": "수박이 시원해요.",
+   "seconds": 1.09,
+   "voice": "dad-yo"
+  },
+  "word/dalgyal/after": {
+   "text": "달걀을 톡 깨요.",
+   "seconds": 1.05,
+   "voice": "dad-yo"
+  },
+  "word/geonjeonji/after": {
+   "text": "건전지를 끼워요.",
+   "seconds": 1.0,
+   "voice": "dad-yo"
+  },
+  "word/gita/after": {
+   "text": "기타 줄을 튕겨요.",
+   "seconds": 1.13,
+   "voice": "dad-yo"
+  },
+  "word/bap/after": {
+   "text": "밥을 냠냠 먹어요.",
+   "seconds": 1.25,
+   "voice": "dad-yo"
+  },
+  "word/keop/after": {
+   "text": "컵에 물을 담아요.",
+   "seconds": 1.0,
+   "voice": "dad-yo"
+  },
+  "word/jong/after": {
+   "text": "종이 땡땡 울려요.",
+   "seconds": 1.12,
+   "voice": "dad-yo"
+  },
+  "word/gabang/after": {
+   "text": "가방을 메고 가요.",
+   "seconds": 1.04,
+   "voice": "dad-yo"
+  },
+  "word/ibul/after": {
+   "text": "이불을 덮고 자요.",
+   "seconds": 0.88,
+   "voice": "dad-yo"
+  },
+  "word/gamja/after": {
+   "text": "감자를 쪄 먹어요.",
+   "seconds": 1.12,
+   "voice": "dad-yo"
+  },
+  "word/chokollit/after": {
+   "text": "초콜릿이 달콤해요.",
+   "seconds": 1.27,
+   "voice": "dad-yo"
+  },
+  "word/hae/after": {
+   "text": "해가 쨍쨍 빛나요.",
+   "seconds": 1.23,
+   "voice": "dad-yo"
+  },
+  "word/ppang/after": {
+   "text": "빵이 폭신폭신해요.",
+   "seconds": 1.71,
+   "voice": "dad-yo"
+  },
+  "word/nabi/after": {
+   "text": "나비가 훨훨 날아요.",
+   "seconds": 1.19,
+   "voice": "dad-yo"
+  },
+  "word/moja/after": {
+   "text": "모자를 머리에 써요.",
+   "seconds": 1.5,
+   "voice": "dad-yo"
+  },
+  "word/kuki/after": {
+   "text": "쿠키가 바삭바삭해요.",
+   "seconds": 1.31,
+   "voice": "dad-yo"
+  },
+  "word/hyuji/after": {
+   "text": "휴지로 코를 닦아요.",
+   "seconds": 1.2,
+   "voice": "dad-yo"
+  },
+  "word/gaji/after": {
+   "text": "가지는 보라색이에요.",
+   "seconds": 1.09,
+   "voice": "dad-yo"
+  },
+  "word/dubu/after": {
+   "text": "두부가 말랑말랑해요.",
+   "seconds": 1.19,
+   "voice": "dad-yo"
+  },
+  "word/piano/after": {
+   "text": "피아노를 띵동 쳐요.",
+   "seconds": 1.47,
+   "voice": "dad-yo"
+  },
+  "word/binu/after": {
+   "text": "비누로 손을 씻어요.",
+   "seconds": 1.26,
+   "voice": "dad-yo"
+  },
+  "word/chima/after": {
+   "text": "치마가 팔랑팔랑해요.",
+   "seconds": 1.4,
+   "voice": "dad-yo"
+  },
+  "word/bi/after": {
+   "text": "비가 주룩주룩 와요.",
+   "seconds": 1.36,
+   "voice": "dad-yo"
+  },
+  "word/mun/after": {
+   "text": "문을 똑똑 두드려요.",
+   "seconds": 1.28,
+   "voice": "dad-yo"
+  },
+  "word/yang/after": {
+   "text": "양털이 복슬복슬해요.",
+   "seconds": 1.32,
+   "voice": "dad-yo"
+  },
+  "word/sinbal/after": {
+   "text": "신발을 신고 나가요.",
+   "seconds": 1.36,
+   "voice": "dad-yo"
+  },
+  "word/ramyeon/after": {
+   "text": "라면이 꼬불꼬불해요.",
+   "seconds": 1.41,
+   "voice": "dad-yo"
+  },
+  "word/girin/after": {
+   "text": "기린은 목이 길어요.",
+   "seconds": 1.23,
+   "voice": "dad-yo"
+  },
+  "word/danggeun/after": {
+   "text": "당근은 주황색이에요.",
+   "seconds": 1.26,
+   "voice": "dad-yo"
+  },
+  "word/hobak/after": {
+   "text": "호박이 둥글둥글해요.",
+   "seconds": 1.35,
+   "voice": "dad-yo"
+  },
+  "word/mandu/after": {
+   "text": "만두가 말랑말랑해요.",
+   "seconds": 1.36,
+   "voice": "dad-yo"
+  },
+  "word/yeonpil/after": {
+   "text": "연필로 글씨를 써요.",
+   "seconds": 1.22,
+   "voice": "dad-yo"
+  },
+  "word/banji/after": {
+   "text": "반지가 반짝반짝해요.",
+   "seconds": 1.63,
+   "voice": "dad-yo"
+  },
+  "word/teureok/after": {
+   "text": "트럭이 짐을 실어요.",
+   "seconds": 1.31,
+   "voice": "dad-yo"
+  },
+  "word/dongjeon/after": {
+   "text": "동전이 반짝반짝해요.",
+   "seconds": 1.36,
+   "voice": "dad-yo"
+  },
+  "word/geureut/after": {
+   "text": "그릇에 밥을 담아요.",
+   "seconds": 1.26,
+   "voice": "dad-yo"
+  },
+  "word/papkon/after": {
+   "text": "팝콘이 톡톡 터져요.",
+   "seconds": 1.25,
+   "voice": "dad-yo"
+  },
+  "word/beullok/after": {
+   "text": "블록을 높이 쌓아요.",
+   "seconds": 1.56,
+   "voice": "dad-yo"
+  },
+  "word/rimokeon/after": {
+   "text": "리모컨을 꾹 눌러요.",
+   "seconds": 1.47,
+   "voice": "dad-yo"
+  },
+  "word/bae/after": {
+   "text": "배가 둥실둥실 떠요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/chaek/after": {
+   "text": "책을 펼쳐서 읽어요.",
+   "seconds": 1.24,
+   "voice": "dad-yo"
+  },
+  "word/kkot/after": {
+   "text": "꽃이 활짝 피었어요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/gorae/after": {
+   "text": "고래가 물을 뿜어요.",
+   "seconds": 1.13,
+   "voice": "dad-yo"
+  },
+  "word/dwaeji/after": {
+   "text": "돼지가 꿀꿀 울어요.",
+   "seconds": 1.53,
+   "voice": "dad-yo"
+  },
+  "word/ttalgi/after": {
+   "text": "딸기가 새콤달콤해요.",
+   "seconds": 1.59,
+   "voice": "dad-yo"
+  },
+  "word/chimdae/after": {
+   "text": "침대에서 쿨쿨 자요.",
+   "seconds": 1.57,
+   "voice": "dad-yo"
+  },
+  "word/gwaja/after": {
+   "text": "과자가 바삭바삭해요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/jelli/after": {
+   "text": "젤리가 말랑말랑해요.",
+   "seconds": 1.18,
+   "voice": "dad-yo"
+  },
+  "word/wanggwan/after": {
+   "text": "왕관을 머리에 써요.",
+   "seconds": 1.49,
+   "voice": "dad-yo"
+  },
+  "word/banana/after": {
+   "text": "바나나는 길고 노래요.",
+   "seconds": 1.86,
+   "voice": "dad-yo"
+  },
+  "word/tajo/after": {
+   "text": "타조는 다리가 길어요.",
+   "seconds": 1.16,
+   "voice": "dad-yo"
+  },
+  "word/gom/after": {
+   "text": "곰이 뒤뚱뒤뚱 걸어요.",
+   "seconds": 1.46,
+   "voice": "dad-yo"
+  },
+  "word/gong/after": {
+   "text": "공을 데굴데굴 굴려요.",
+   "seconds": 1.49,
+   "voice": "dad-yo"
+  },
+  "word/dal/after": {
+   "text": "달이 밤하늘에 떴어요.",
+   "seconds": 1.34,
+   "voice": "dad-yo"
+  },
+  "word/byeol/after": {
+   "text": "별이 반짝반짝 빛나요.",
+   "seconds": 1.73,
+   "voice": "dad-yo"
+  },
+  "word/bam/after": {
+   "text": "밤송이는 따끔따끔해요.",
+   "seconds": 1.64,
+   "voice": "dad-yo"
+  },
+  "word/beoseot/after": {
+   "text": "버섯이 쏙 올라왔어요.",
+   "seconds": 1.46,
+   "voice": "dad-yo"
+  },
+  "word/robot/after": {
+   "text": "로봇이 삐삐 움직여요.",
+   "seconds": 1.59,
+   "voice": "dad-yo"
+  },
+  "word/gangaji/after": {
+   "text": "강아지가 멍멍 짖어요.",
+   "seconds": 1.4,
+   "voice": "dad-yo"
+  },
+  "word/yangdongi/after": {
+   "text": "양동이에 물을 담아요.",
+   "seconds": 1.35,
+   "voice": "dad-yo"
+  },
+  "word/jadongcha/after": {
+   "text": "자동차가 빵빵 달려요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/jajeongeo/after": {
+   "text": "자전거 페달을 밟아요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/gawi/after": {
+   "text": "가위로 종이를 오려요.",
+   "seconds": 1.44,
+   "voice": "dad-yo"
+  },
+  "word/sigye/after": {
+   "text": "시계가 똑딱똑딱 가요.",
+   "seconds": 1.69,
+   "voice": "dad-yo"
+  },
+  "word/kokkiri/after": {
+   "text": "코끼리는 코가 길어요.",
+   "seconds": 1.68,
+   "voice": "dad-yo"
+  },
+  "word/keikeu/after": {
+   "text": "케이크에 촛불을 켜요.",
+   "seconds": 1.36,
+   "voice": "dad-yo"
+  },
+  "word/uyu/after": {
+   "text": "우유를 꿀꺽꿀꺽 마셔요.",
+   "seconds": 1.94,
+   "voice": "dad-yo"
+  },
+  "word/gicha/after": {
+   "text": "기차가 칙칙폭폭 달려요.",
+   "seconds": 1.75,
+   "voice": "dad-yo"
+  },
+  "word/so/after": {
+   "text": "소가 음매 하고 울어요.",
+   "seconds": 1.45,
+   "voice": "dad-yo"
+  },
+  "word/pija/after": {
+   "text": "피자를 한 조각 먹어요.",
+   "seconds": 1.39,
+   "voice": "dad-yo"
+  },
+  "word/pokeu/after": {
+   "text": "포크로 콕 찍어 먹어요.",
+   "seconds": 1.4,
+   "voice": "dad-yo"
+  },
+  "word/yoyo/after": {
+   "text": "요요가 오르락내리락해요.",
+   "seconds": 1.53,
+   "voice": "dad-yo"
+  },
+  "word/ip/after": {
+   "text": "잎이 살랑살랑 흔들려요.",
+   "seconds": 1.65,
+   "voice": "dad-yo"
+  },
+  "word/yeon/after": {
+   "text": "연이 하늘 높이 날아요.",
+   "seconds": 1.19,
+   "voice": "dad-yo"
+  },
+  "word/gureum/after": {
+   "text": "구름이 둥실둥실 떠가요.",
+   "seconds": 1.58,
+   "voice": "dad-yo"
+  },
+  "word/sugeon/after": {
+   "text": "수건으로 얼굴을 닦아요.",
+   "seconds": 1.45,
+   "voice": "dad-yo"
+  },
+  "word/sangja/after": {
+   "text": "상자에 장난감을 넣어요.",
+   "seconds": 1.46,
+   "voice": "dad-yo"
+  },
+  "word/panda/after": {
+   "text": "판다가 대나무를 먹어요.",
+   "seconds": 1.92,
+   "voice": "dad-yo"
+  },
+  "word/nakta/after": {
+   "text": "낙타 등에 혹이 있어요.",
+   "seconds": 1.2,
+   "voice": "dad-yo"
+  },
+  "word/maneul/after": {
+   "text": "마늘은 하얗고 동글해요.",
+   "seconds": 1.57,
+   "voice": "dad-yo"
+  },
+  "word/pungseon/after": {
+   "text": "풍선이 하늘로 날아가요.",
+   "seconds": 1.43,
+   "voice": "dad-yo"
+  },
+  "word/angyeong/after": {
+   "text": "안경을 쓰면 잘 보여요.",
+   "seconds": 1.44,
+   "voice": "dad-yo"
+  },
+  "word/sangeo/after": {
+   "text": "상어가 바다를 헤엄쳐요.",
+   "seconds": 1.47,
+   "voice": "dad-yo"
+  },
+  "word/tokki/after": {
+   "text": "토끼가 깡충깡충 뛰어요.",
+   "seconds": 2.23,
+   "voice": "dad-yo"
+  },
+  "word/sagwa/after": {
+   "text": "사과가 빨갛게 익었어요.",
+   "seconds": 1.66,
+   "voice": "dad-yo"
+  },
+  "word/penggwin/after": {
+   "text": "펭귄이 뒤뚱뒤뚱 걸어요.",
+   "seconds": 1.74,
+   "voice": "dad-yo"
+  },
+  "word/bihaenggi/after": {
+   "text": "비행기가 하늘을 날아요.",
+   "seconds": 1.46,
+   "voice": "dad-yo"
+  },
+  "word/paengi/after": {
+   "text": "팽이가 빙글빙글 돌아요.",
+   "seconds": 1.44,
+   "voice": "dad-yo"
+  },
+  "word/saja/after": {
+   "text": "사자가 어흥 하고 울어요.",
+   "seconds": 1.71,
+   "voice": "dad-yo"
+  },
+  "word/podo/after": {
+   "text": "포도가 주렁주렁 열렸어요.",
+   "seconds": 1.46,
+   "voice": "dad-yo"
+  },
+  "word/hama/after": {
+   "text": "하마가 입을 크게 벌려요.",
+   "seconds": 1.38,
+   "voice": "dad-yo"
+  },
+  "word/yeou/after": {
+   "text": "여우 꼬리가 복슬복슬해요.",
+   "seconds": 1.76,
+   "voice": "dad-yo"
+  },
+  "word/pa/after": {
+   "text": "파는 초록색이고 길쭉해요.",
+   "seconds": 2.21,
+   "voice": "dad-yo"
+  },
+  "word/hodu/after": {
+   "text": "호두는 껍데기가 딱딱해요.",
+   "seconds": 1.82,
+   "voice": "dad-yo"
+  },
+  "word/sadari/after": {
+   "text": "사다리를 하나씩 올라가요.",
+   "seconds": 1.68,
+   "voice": "dad-yo"
+  },
+  "word/neoguri/after": {
+   "text": "너구리가 살금살금 걸어요.",
+   "seconds": 1.51,
+   "voice": "dad-yo"
+  },
+  "word/gam/after": {
+   "text": "감이 주황색으로 익었어요.",
+   "seconds": 1.6,
+   "voice": "dad-yo"
+  },
+  "word/mal/after": {
+   "text": "말이 따가닥따가닥 달려요.",
+   "seconds": 1.77,
+   "voice": "dad-yo"
+  },
+  "word/usan/after": {
+   "text": "비 오는 날 우산을 써요.",
+   "seconds": 1.74,
+   "voice": "dad-yo"
+  },
+  "word/geoul/after": {
+   "text": "거울에 내 얼굴이 보여요.",
+   "seconds": 1.26,
+   "voice": "dad-yo"
+  },
+  "word/yangpa/after": {
+   "text": "양파를 까면 눈물이 나요.",
+   "seconds": 1.95,
+   "voice": "dad-yo"
+  },
+  "word/buheongi/after": {
+   "text": "부엉이가 부엉부엉 울어요.",
+   "seconds": 2.11,
+   "voice": "dad-yo"
+  },
+  "word/byeongari/after": {
+   "text": "병아리가 삐약삐약 울어요.",
+   "seconds": 1.76,
+   "voice": "dad-yo"
+  },
+  "word/keureyong/after": {
+   "text": "크레용으로 그림을 그려요.",
+   "seconds": 1.57,
+   "voice": "dad-yo"
+  },
+  "word/gaeguri/after": {
+   "text": "개구리가 개굴개굴 울어요.",
+   "seconds": 1.7,
+   "voice": "dad-yo"
+  },
+  "word/jusawi/after": {
+   "text": "주사위를 데굴데굴 굴려요.",
+   "seconds": 1.65,
+   "voice": "dad-yo"
+  },
+  "word/haebaragi/after": {
+   "text": "해바라기가 해를 바라봐요.",
+   "seconds": 1.6,
+   "voice": "dad-yo"
+  },
+  "word/chijeu/after": {
+   "text": "치즈에 구멍이 숭숭 났어요.",
+   "seconds": 1.79,
+   "voice": "dad-yo"
+  },
+  "word/dotori/after": {
+   "text": "다람쥐가 도토리를 좋아해요.",
+   "seconds": 1.61,
+   "voice": "dad-yo"
+  },
+  "word/otobai/after": {
+   "text": "오토바이가 부릉부릉 달려요.",
+   "seconds": 1.61,
+   "voice": "dad-yo"
+  },
+  "word/goyangi/after": {
+   "text": "고양이가 야옹 하고 울어요.",
+   "seconds": 2.18,
+   "voice": "dad-yo"
+  },
+  "word/ojingeo/after": {
+   "text": "오징어는 다리가 열 개예요.",
+   "seconds": 1.65,
+   "voice": "dad-yo"
+  },
+  "word/mujigae/after": {
+   "text": "비가 그치면 무지개가 떠요.",
+   "seconds": 1.64,
+   "voice": "dad-yo"
+  },
+  "word/roket/after": {
+   "text": "로켓이 우주로 슝 날아가요.",
+   "seconds": 1.81,
+   "voice": "dad-yo"
+  },
+  "word/doneot/after": {
+   "text": "도넛 가운데에 구멍이 있어요.",
+   "seconds": 1.91,
+   "voice": "dad-yo"
   }
  },
  "voice": "dad-yo",
- "updated": "2026-12-18 13:01"
+ "updated": "2026-12-18 15:22"
 }
