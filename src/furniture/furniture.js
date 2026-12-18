@@ -1,7 +1,7 @@
 // Furniture + decor for every room of layout.js. createFurniture({ scene, Q, house }) -> { group, colliders, surfaces, update, lamps, stats }
 // All placement is in world coordinates derived from the layout (room rects, wall faces). Geometry is merged per material;
 // repeated pieces (dining chairs, bar stools, books) are instanced.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { ROOMS, FLOOR_Y, CEIL_Y, WALL_T, OUTSIDE, roomById } from '../layout.js';
 import { createBuilder } from './builder.js';
 import { STAGE } from '../stage.js';

@@ -2,7 +2,7 @@
 //  inner — fizz bubbles that live INSIDE the slime (renderOrder ITEMS_RENDER_ORDER.inner, drawn before the slime's
 //          transparent body so the jelly blends over them); they ride along with the eater via anchor slots.
 //  outer — the "뿅!" pop: star sparkles, soft colour flash, expanding ring (renderOrder ITEMS_RENDER_ORDER.outer).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 // Pomu (src/player/pomu.js): 9 blob, 10 back filter, 11 front filter, 12 lit shell + face.
 export const ITEMS_RENDER_ORDER = { blob: -3, engulfed: 11.5, inner: 11.6, outer: 20 };

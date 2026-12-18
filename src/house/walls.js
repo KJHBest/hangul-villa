@@ -2,7 +2,7 @@
 // right), returns at every opening, door linings + casings + OPEN door leaves with handles, slim black window frames with
 // mullions, full-height glazing with thin frames, stone sills, skirting boards. Emits colliders (walls incl. jambs, glass,
 // sills, door leaves) and door metadata.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y, WALL_T, WALLS, ROOMS, roomAt, roomById } from '../layout.js';
 import { boxCollider, intervalSub, V } from './builder.js';
 import { STAGE } from '../stage.js';

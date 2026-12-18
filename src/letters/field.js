@@ -8,7 +8,7 @@
 //
 // world = 충돌 세계(player/collide.js). room = { x0, x1, z0, z1 }.
 // 판이 바뀔 때마다 set() 으로 글자를 새로 놓는다. 자리는 매번 달라진다 (자리로 글자를 외우지 않게).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { createLetter } from './letterMesh.js';
 
 const SPACING = 1.15;        // 글자 사이의 최소 거리 (m): 실수로 옆 글자를 건드리지 않게

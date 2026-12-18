@@ -4,7 +4,7 @@
 // Rule (co-op): colliders + surfaces must be IDENTICAL on every quality tier — the mess generator places items on them and
 // every client must build the same item set. So only decor (no f.box / f.cyl / f.surf / proto cols) may depend on `q`.
 // Rooms keep the villa's slot ids (living = gym, kitchen = cafeteria, den / kids = classrooms, …): see layout-school.js.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y, WALL_T, FOOT, roomById } from '../layout.js';
 import { createBuilder } from './builder.js';
 import { buildContactShadows } from './contact.js';

@@ -4,7 +4,7 @@
 //   createWordObject(word: { text, model }, { envMap, showModel }) ->
 //     { object, word, radius, height, fillTag(i), reveal(), leave(), update(dt, camera), dispose(), revealed }
 //   showModel = true 면 이름표의 빈칸에 글자가 흐리게 비친다 ("따라 찾기": 모양을 보고 같은 글자를 찾는다).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { buildModel, MODEL_SIZE } from './models.js';
 import { glyphGeometry, puckGeometry, blobTexture, PALETTE } from '../letters/letterMesh.js';
 

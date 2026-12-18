@@ -1,7 +1,7 @@
 // Feature architecture: the board-formed concrete fireplace wall that rises the full 6.8 m of the living room (east side,
 // under the master bedroom's "art wall"), a floating travertine hearth bench, a live linear fire, the walnut slat wall on the
 // living room's north wall (under the gallery), and the guest-bath vanity build-out with a lit alcove.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { mat } from '../look/materials.js';
 import { boxCollider, V } from './builder.js';
 import { buildLayeredWall, wallColliders } from './walls.js';

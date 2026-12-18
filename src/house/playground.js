@@ -2,8 +2,8 @@
 // createPlaygroundGround({ scene, Q }) -> { group, colliders, rooms, surfaces, glass, spawnPoints, update, ... }
 // Flat rubber-mat / sand ground in zone colours, a low fence with an invisible wall above it (nobody leaves), trees,
 // lamp posts, benches outside, apartment blocks + hills far away. The equipment is in src/furniture/playground.js.
-import * as THREE from 'three';
-import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeVertices } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { ROOMS, FOOT } from '../layout.js';
 import { Builder, V, boxCollider, rng } from './builder.js';
 import { face } from './walls.js';

@@ -4,7 +4,7 @@
 // same floor only). If this floor has nothing edible left (or Pomu just became big enough for the stairs and the lower floor
 // is thin), they point to the stairs. They fade out the moment Pomu eats again. 1 draw call (InstancedMesh, additive).
 //   createGuide({ scene, items, Q }) -> { update(dt, state, clock, stickMag), target: Vector3|null, mode, dispose() }
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { GAME } from '../config.js';
 import { FLOOR_Y, STAIRS, HAS_STAIRS, roomAt } from '../layout.js';
 

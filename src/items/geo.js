@@ -1,8 +1,8 @@
 // Procedural geometry toolkit for the mess catalog: seeded RNG + value noise, part-based builder with per-vertex
 // color / tint flag / roughness / metalness, deformers, normalisation to a target bounding diameter, UVs in meters.
-import * as THREE from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeGeometries } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
+import { RoundedBoxGeometry } from '../../lib/three/addons/geometries/RoundedBoxGeometry.js';
 
 // ------------------------------------------------------------------ randomness
 export function makeRng(seed) {

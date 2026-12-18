@@ -8,7 +8,7 @@
 //   focus = 지금 봐야 할 것들(남은 글자, 이름을 잃은 물건). 포무만 따라가면 포무가 구석에 있을 때 찾을 글자가 화면 밖으로 나간다.
 //   그래서 포무와 focus 가 모두 들어오도록 좌우 자리를 잡고, 그래도 모자라면 화각을 넓힌다 (가까이 모여 있으면 다시 좁힌다).
 //   글자는 화면과 나란히 서 있으므로 화각이 넓어져도 모양이 찌그러지지 않는다.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 const TAN_MIN = Math.tan(THREE.MathUtils.degToRad(36));      // 가로 화각의 절반: 가장 좁게 (72도)
 const TAN_MAX = Math.tan(THREE.MathUtils.degToRad(44));      // 가장 넓게 (88도). 더 넓히면 가장자리의 가구가 크게 휘어 보인다: 못 담는 글자는 화면 가장자리의 방울이 맡는다

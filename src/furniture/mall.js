@@ -2,7 +2,7 @@
 //   step(dt, tAbs?)   advances the robot (tAbs = shared clock in co-op: everybody sees it in the same place)
 //   robot             { pos: Vector3, radius, level } — main.js checks who it catches (caught = dazed for a few seconds)
 // Rule (co-op): colliders + surfaces are identical on every quality tier.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y, roomById } from '../layout.js';
 import { mat } from '../look/materials.js';
 import { createBuilder } from './builder.js';

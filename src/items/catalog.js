@@ -1,7 +1,7 @@
 // The mess catalog: 65 procedural item types across ITEM_TIERS. Each type builds ONE merged geometry (vertex colours,
 // per-part tint flag / roughness / metalness in `aSurf`) normalised to its nominal bounding diameter `size` (meters).
 // Per-instance colour (instanceColor) multiplies the parts flagged tint:1 — `palette` lists the variants.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { tr } from '../i18n.js';
 import { Parts, box, rbox, cyl, sph, ico, torus, cone, lathe, tube, capsule, extrude, deform, lumpy, flatBottom, bendX, fbm, vnoise, setDetail, getDetail } from './geo.js';
 

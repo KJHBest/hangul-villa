@@ -1,7 +1,7 @@
 // 뿅! 클린빌라 — the villa architecture, built procedurally from layout.js.
 // createHouse({ scene, Q }) -> { group, colliders, rooms, surfaces, glass, spawnPoints, update(dt, camera), ...extras }
 // All static geometry is merged into one mesh per material (see builder.js); only the pool water and the fire are dynamic.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { ROOMS, FLOOR_Y } from '../layout.js';
 import { STAGE } from '../stage.js';
 import { Builder, V } from './builder.js';

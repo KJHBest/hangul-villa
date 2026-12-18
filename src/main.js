@@ -8,7 +8,7 @@
 // URL: ?q=high|medium|low   ?mode=playground   ?show=ㅏㅓㅗ가나 (놀이터에 놓을 글자)   ?lesson=N (타이틀의 [이어서 하기]가 N번째 판부터, 0부터 셈)
 //      ?seed=N (글자 자리)   ?adapt=0 (해상도 자동 조절 끔)   ?fresh=1 (저장된 진도를 쓰지 않음)
 // 확인용 손잡이: window.__hv (맨 아래)
-import * as THREE from 'three';
+import * as THREE from '../lib/three/build/three.module.js';
 import { QUALITY, GAME } from './config.js';
 import { roomById, FLOOR_Y } from './layout.js';
 import { setEnvironment, setMaterialQuality, materialsReady, applyProbes } from './look/materials.js';
@@ -34,6 +34,7 @@ import { createLessonRunner } from './lesson/lesson.js';
 import { soundOf, nameOf, CONSONANTS, isSyllable, isJamo } from './hangul/hangul.js';
 import { PLAYGROUND, SAY, LEVELS } from './data/content.js';
 
+window.__hvBooted = true;      // 여기까지 왔으면 모든 모듈을 읽었다 (index.html 의 '시작하지 못했어요' 안내를 끈다)
 const $ = (id) => document.getElementById(id);
 function fatal(msg) { const el = $('fatal'); el.hidden = false; el.textContent = '⚠ ' + msg; }
 window.addEventListener('error', (e) => { if (e.message) fatal(e.message + (e.filename ? `\n${e.filename}:${e.lineno}` : '')); });
@@ -59,8 +60,18 @@ const KID = {
   game: { baseSpeed: 0.95, maxSpeedPerRadius: 3.0, moveAccel: 4.2 },
 };
 
+/** iPadOS·iOS 15 이하 (아이패드 에어 2 등: 업데이트가 끝난 기기). Safari 가 오래되고 기기가 약하다 -> 가장 가볍게. */
+function oldApple() {
+  const ua = navigator.userAgent || '';
+  const apple = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
+  const m = /OS (\d+)_\d+[^)]*like Mac OS X/.exec(ua) || /Version\/(\d+)\.[\d.]+.*Safari/.exec(ua);
+  return apple && !!m && +m[1] < 16;
+}
+const OLD_APPLE = oldApple();
+
 function detectQuality() {
   const q = URLP.get('q'); if (q && QUALITY[q]) return q;
+  if (OLD_APPLE) return 'low';
   const ua = navigator.userAgent || '';
   const iPad = /iPad/.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
   if (iPad) return 'medium';
@@ -204,7 +215,8 @@ async function boot() {
   scene.add(marker);
 
   await progress(0.8, '마무리 중…');
-  const post = URLP.get('post') === '0' ? null : createPost({ renderer, scene, camera, Q });
+  // 후처리(빛 번짐 등): 구형 아이패드는 끈다 (?post=1 로 켤 수 있다)
+  const post = URLP.get('post') === '0' || (OLD_APPLE && URLP.get('post') !== '1') ? null : createPost({ renderer, scene, camera, Q });
   const render = post ? (dt) => post.render(dt) : () => renderer.render(scene, camera);
 
   // ---------------------------------------------------------------- 한 프레임

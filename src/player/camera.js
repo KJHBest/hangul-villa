@@ -3,7 +3,7 @@
 // look input orbits, auto-follows behind the motion after a moment without look input; padded segment casts against the
 // static colliders keep it out of walls/ceilings (pull in instantly, ease back out; raise when squeezed); springs on the
 // target; FOV kick on dash; shake on bumps.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 const TAU = Math.PI * 2;
 const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));

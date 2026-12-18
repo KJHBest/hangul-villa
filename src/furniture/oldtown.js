@@ -4,7 +4,7 @@
 // trees, barrels and crates, the well on the church square, hedges and a pavilion in the hill garden, boats on the river.
 // Table tops / stall counters / benches are mess surfaces.
 // Rule (co-op): colliders + surfaces are identical on every quality tier (the mess is placed on them).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y, roomById } from '../layout.js';
 import { UP, RIVER, NQ, SQ, TOWN_LAMPS, TOWN_LAMP_H } from '../layout-oldtown.js';
 import { createBuilder } from './builder.js';

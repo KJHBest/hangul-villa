@@ -10,7 +10,7 @@
 //   setProbes(probeData)       lighting.js hands over the probe atlas (per-fragment room selection + box projection)
 //   updateMaterials(dt)        animated uniforms (pool water, caustics); lighting.update() calls it
 //   materialTime               shared { value: seconds } uniform
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { QUALITY, SUN } from '../config.js';
 import { generateFamily, familyInfo, familySize, makeField, FN } from './texgen.js';
 

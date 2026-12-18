@@ -12,7 +12,7 @@
 //
 //   createLessonRunner(ctx) -> { start(index), abort(), update(dt), state, wanted() -> 지금 삼켜야 맞는 글자들, choose('next' | 'again' | 'home'),
 //                                onHome(fn) }   결과 화면에서 집을 고르면 onHome 이 불린다
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { createScript } from './script.js';
 import { soundOf, nameOf, decompose } from '../hangul/hangul.js';
 import { SAY, PRAISE, PRAISE_AFTER_MISS, WORDS } from '../data/content.js';

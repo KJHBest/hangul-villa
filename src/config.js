@@ -1,5 +1,5 @@
 // Shared constants: sun, quality tiers, gameplay tuning, item tiers. (lead-owned; ask before changing)
-import * as THREE from 'three';
+import * as THREE from '../lib/three/build/three.module.js';
 import { STAGE } from './stage.js';
 
 // ---------------------------------------------------------------- golden hour

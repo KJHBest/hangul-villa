@@ -14,8 +14,8 @@
 // speed stretch + front smear, inertial lean/slosh (springs), surface ripples (jiggle), local bulge (gulp) and soft
 // flattening against up to 3 contact planes (walls, door jambs, table undersides) so the slime visibly squeezes.
 // Plus a blob contact shadow with a faint coloured caustic.
-import * as THREE from 'three';
-import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeVertices } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { mat } from '../look/materials.js';
 
 const MAX_PLANES = 3;

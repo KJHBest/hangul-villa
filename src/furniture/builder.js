@@ -4,8 +4,8 @@
 // Tinting: "tintable" material keys are always used with vertexColors; a piece asks for a colour T and the vertex colour is
 // set to T / REF[key] (linear), so the final albedo ≈ T whatever procedural texture lookdev puts behind the key, and all
 // tints of one key still share ONE material (= one draw call).
-import * as THREE from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeGeometries } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { mat } from '../look/materials.js';
 
 // documented base colours of the tintable keys (from materials.js) — the "average albedo" the tint ratio is taken against

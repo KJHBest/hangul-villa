@@ -2,8 +2,8 @@
 // sand sports ground with a running track + centre line, football goals, a basketball hoop, the 구령대 (review stand) with
 // a flagpole under the classroom windows, round trees along the fence, a brick gate; a paved forecourt at the main
 // entrance on the north side and green hills far away. No colliders (nobody gets outside).
-import * as THREE from 'three';
-import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeVertices } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { FOOT } from '../layout.js';
 import { rng, rectSubAll } from './builder.js';
 import { face } from './walls.js';

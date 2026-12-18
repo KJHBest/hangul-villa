@@ -2,7 +2,7 @@
 // dark under the footprint, fading out a hand's width beyond it). Reads as the ambient occlusion where a sofa / cabinet /
 // bed meets the floor — the thing the eye uses to "ground" objects — on every tier (high also has GTAO, so it is lighter).
 // 1 draw call, no textures.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y } from '../layout.js';
 import { mat } from '../look/materials.js';
 

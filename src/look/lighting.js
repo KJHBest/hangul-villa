@@ -9,8 +9,8 @@
 //   Every mat() material picks its room probe per fragment and box-projects reflections + irradiance (see materials.js).
 //   High tier does 2 bounces. Low tier: a single living-room capture used as a global env map.
 // - Interior lamps: up to N warm point lights placed at the brightest lamp_shade / bulb_warm meshes (no shadows).
-import * as THREE from 'three';
-import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { FullScreenQuad } from '../../lib/three/addons/postprocessing/Pass.js';
 import { SUN, SKY } from '../config.js';
 import { STAGE } from '../stage.js';
 import { ROOMS, FLOOR_Y, OUTSIDE } from '../layout.js';

@@ -4,7 +4,7 @@
 //   createGulpTime({ scene, floorY, randomPoint() -> { x, z }, Q }) ->
 //     { start(count), stop(), update(dt, pomu: { pos, radius }) -> 이번 프레임에 먹은 수, active, eaten, left,
 //       onEat(fn(x, y, z, color)) }
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 const COLORS = [0xff5c7a, 0xffb43a, 0x5cc8ff, 0x8be36b, 0xc38bff, 0xff8fd0, 0xffe14a];
 const R = 0.07, GRAVITY = 9, PULL = 0.62;        // 사탕 반지름, 떨어지는 빠르기, 빨려 드는 거리(포무 겉에서)

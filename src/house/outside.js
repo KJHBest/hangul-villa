@@ -1,10 +1,10 @@
 // Outside the glass: teak terrace platform, infinity pool (animated water surface, knife edge, catch basin), lower deck,
 // garden terrain (flat garden -> cliff to the sea in the south + west, hills north + east), low stone garden walls, cliff-edge
 // glass balustrades, travertine entry path, planters, and procedural tropical plants (palms, bananas, agaves, shrubs).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { mat } from '../look/materials.js';
 import { OUTSIDE } from '../layout.js';
-import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import { mergeVertices } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { rng, rectSubAll } from './builder.js';
 import { face } from './walls.js';
 import { railing } from './stairs.js';

@@ -8,7 +8,7 @@
 // Built with the furniture builder: its tintable keys (stucco, roof_tile, cobble …) take a colour per house through vertex
 // colours, so the whole town is a handful of materials, and windows / flower boxes / balconies are instanced.
 // Rule (co-op): colliders + surfaces are identical on every quality tier; only decoration depends on Q.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { ROOMS, FOOT, FLOOR_Y } from '../layout.js';
 import {
   UP, RIVER, NQ, SQ, BRIDGES, SKYBRIDGE, TOWN_RAMPS, QUAY_LANDING, HILL_CUT, UPPER_BLOCKS, TOWN_BLOCKS, TOWN_HALL, GATE_TOWER, CHURCH, TOWN_SPAWN,

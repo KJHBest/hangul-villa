@@ -1,6 +1,6 @@
 // Furniture pieces (part 2): kitchen, bedroom, bathroom, kids, study, outdoor.
 // Local frame: origin on the floor at the footprint centre, front facing +Z (back against the wall at -Z), width along X.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { rbox, cushion, pillow, box, cyl, lathe, sphere, torus, tube, slab, roundRectShape, stadiumShape, ellipseShape, bendX, drape, rng } from './shapes.js';
 import { K, COL, tableLamp, bookRow, bookStack, vase, bowl, smallPlant, candle, photoFrame, sculptureSmall, mirrorRect, sconce, bladePlant } from './pieces.js';
 

@@ -1,7 +1,7 @@
 // Procedural geometry kit for furniture: rounded/puffy boxes, lathes, tubes, bends, leaves, drapes, art canvases.
 // Conventions: meters, Y up, UVs in meters (1 UV unit = 1 m). Every generator returns an indexed BufferGeometry with
 // position / normal / uv (some add `color`). Geometry is consumed (transformed in place) by the builder.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 // ------------------------------------------------------------------ seeded random + noise
 export function rng(seed) {

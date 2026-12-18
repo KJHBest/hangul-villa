@@ -8,7 +8,7 @@
 //     { axes: { moveX, moveY }, buttons: { jump, dash }, pressed: {}, target: Vector3|null, bot,
 //       update(dt, pomu: { pos, radius }, camera), goTo(point, pomu), setEnabled(bool), dispose() }
 // axes 는 카메라 기준이다 (moveX = 화면 오른쪽, moveY = 화면 위쪽). player.js 가 카메라 방향으로 풀어 쓴다.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 
 const DEAD = 14;          // px: 이만큼 움직이기 전에는 "누르기"로 본다
 const FULL = 78;          // px: 이만큼 끌면 가장 빠르게

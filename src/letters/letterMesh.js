@@ -8,8 +8,8 @@
 //
 // **글자는 항상 바로 선다.** ㅏ ㅓ ㅗ ㅜ 는 서로 돌린 모양이고 ㄱ 과 ㄴ 도 그렇다. 글자가 구르거나 뒤집혀 보이면 다른 글자가 된다.
 // 그래서 글자 젤리는 물리로 굴리지 않고, 매 프레임 화면과 나란히 세운다 (기울거나, 좌우가 바뀌거나, 뒤집히는 일이 없다).
-import * as THREE from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { mergeGeometries } from '../../lib/three/addons/utils/BufferGeometryUtils.js';
 import { glyphParts } from '../hangul/strokes.js';
 import { isSyllable, isVowel } from '../hangul/hangul.js';
 

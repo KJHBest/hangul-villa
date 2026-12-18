@@ -16,7 +16,7 @@
 // (min(0.86 r, max(0.47, 0.5 r))): big Pomu squishes into walls and squeezes through 1 m doorways (the mesh flattens against
 // the contact planes). Stuck detection (e.g. after growing under a table) pushes out to the nearest free spot.
 // Stairs ('ramp' colliders) are a smooth slope only when r >= GAME.stairRadius, else risers (walls).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { GAME, ITEM_TIERS } from '../config.js';
 import { levelAt } from '../layout.js';
 import { createCollisionWorld } from './collide.js';

@@ -2,7 +2,7 @@
 // createMall({ scene, Q }) -> { group, colliders, rooms, surfaces, glass, spawnPoints, update, ramps, ... }
 // Three floors around an atrium void with a giant Christmas tree under a glass roof; open-front shops west + east;
 // ramps along the void edges (two are escalators: their collider's ride() carries you up).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { ROOMS, FLOOR_Y, FOOT } from '../layout.js';
 import { MALL_VOID as VOID, MALL_RAMPS, MALL_HOLES, MALL_ROOF_Y as ROOF } from '../layout-mall.js';
 import { Builder, V, boxCollider, rectSubAll, rng } from './builder.js';

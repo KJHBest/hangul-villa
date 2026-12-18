@@ -7,13 +7,13 @@
 //   -> UnrealBloomPass (subtle, soft-knee clamped bright pass)
 //   -> GradeOutputPass (warm filmic grade, split toning, gentle vignette, grain, then the renderer's tone mapping + sRGB)
 //   -> SMAAPass (Q.smaa) | FXAAPass (medium)
-import * as THREE from 'three';
-import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
-import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
-import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
-import { FXAAPass } from 'three/addons/postprocessing/FXAAPass.js';
-import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
-import { Pass, FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
+import * as THREE from '../../lib/three/build/three.module.js';
+import { EffectComposer } from '../../lib/three/addons/postprocessing/EffectComposer.js';
+import { UnrealBloomPass } from '../../lib/three/addons/postprocessing/UnrealBloomPass.js';
+import { SMAAPass } from '../../lib/three/addons/postprocessing/SMAAPass.js';
+import { FXAAPass } from '../../lib/three/addons/postprocessing/FXAAPass.js';
+import { GTAOPass } from '../../lib/three/addons/postprocessing/GTAOPass.js';
+import { Pass, FullScreenQuad } from '../../lib/three/addons/postprocessing/Pass.js';
 
 const FS_VERT = /* glsl */`
 varying vec2 vUv;

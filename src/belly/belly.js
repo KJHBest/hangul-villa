@@ -13,7 +13,7 @@
 //
 // 그리는 순서: 포무의 몸은 10(뒤쪽 색), 11(앞쪽 색), 12(겉면과 얼굴) 순서로 그려진다. 뱃속 글자는 11.5 에 그려서
 // 몸 색에 물들지 않고(글자색이 그대로 보인다) 반짝이는 겉면 아래에 놓인다.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { strokesGeometry } from '../letters/letterMesh.js';
 import { glyphParts, frameBoxes } from '../hangul/strokes.js';
 import { isSyllable, isVowel } from '../hangul/hangul.js';

@@ -7,7 +7,7 @@
 // riders bounce you, the seesaw tips under your weight (bigger Pomu = heavier).
 // Rule (co-op): static colliders + surfaces are identical on every quality tier (the mess is placed on them); the moving
 // parts never carry mess.
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { FLOOR_Y, roomById } from '../layout.js';
 import { mat } from '../look/materials.js';
 import { createBuilder } from './builder.js';

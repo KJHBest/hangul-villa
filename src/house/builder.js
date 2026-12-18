@@ -1,6 +1,6 @@
 // Geometry accumulator for the villa: everything static is emitted as raw quads / boxes into per-material buckets and
 // turned into ONE merged mesh per material at the end. UVs are in meters (box projection on the face normal).
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { mat } from '../look/materials.js';
 
 // Material keys that never cast sun shadows (transparent / emissive / tiny).

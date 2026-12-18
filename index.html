@@ -21,6 +21,23 @@
     globalThis.PCV_STAGE = 'villa';
     window.PCV_LOCALE = 'ko';
   </script>
+  <script>
+    // 아주 오래된 브라우저 안내: 게임 파일을 읽다가 오류가 나서 시작조차 못 하면(로딩 화면에서 멈추면) 그 이유를 화면에 보여 준다.
+    // 게임이 시작되면(main.js 가 window.__hvBooted 를 켠다) 그 뒤의 오류는 main.js 가 보여 준다. 오래된 브라우저에서도 돌게 옛 문법만 쓴다.
+    (function () {
+      var shown = false;
+      function show(msg) {
+        if (shown || window.__hvBooted) return;
+        var f = document.getElementById('fatal');
+        if (!f) return;
+        shown = true; f.hidden = false;
+        f.textContent = '이 기기에서 게임을 열지 못했어요.\n' + msg + '\n\n' + navigator.userAgent;
+      }
+      window.addEventListener('error', function (e) { show((e.message || '알 수 없는 오류') + (e.filename ? '\n' + e.filename + ':' + e.lineno : '')); });
+      window.addEventListener('unhandledrejection', function (e) { show(String(e.reason && (e.reason.message || e.reason))); });
+      setTimeout(function () { if (!window.__hvBooted) show('40초가 지나도 시작하지 못했어요.'); }, 40000);
+    })();
+  </script>
   <script type="importmap">
   { "imports": { "three": "./lib/three/build/three.module.js", "three/addons/": "./lib/three/addons/" } }
   </script>
@@ -43,7 +60,15 @@
   <script type="module" src="src/main.js"></script>
   <script>
     // 오프라인 저장 (sw.js). 처음 열 때 모든 파일을 받아 두어, 홈 화면에 추가한 앱이 인터넷 없이도 열린다.
-    if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch((e) => console.warn('[sw]', e)));
+    // 새 판을 받아 둔 직후: 아직 로딩 화면이나 타이틀이면 한 번 새로 열어 바로 새 판으로 (놀이 중이면 그대로 두고 다음에 열 때).
+    if ('serviceWorker' in navigator) addEventListener('load', function () {
+      var had = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        var t = document.querySelector('.title'), l = document.getElementById('loader');
+        if (had && !window.__hvReloaded && ((t && !t.hidden) || (l && !l.classList.contains('hidden')))) { window.__hvReloaded = true; location.reload(); }
+      });
+      navigator.serviceWorker.register('sw.js').catch(function (e) { console.warn('[sw]', e); });
+    });
   </script>
 </body>
 </html>

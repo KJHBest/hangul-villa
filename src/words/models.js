@@ -1,7 +1,7 @@
 // 뿅! 한글빌라 — 낱말의 물건 모델.  [words]
 // 기존 게임의 물건처럼 절차 생성이다 (items/geo.js 의 Parts 와 기본 도형). 장난감처럼 단순하고 둥글게, 멀리서도 무엇인지 알아보게.
 //   buildModel(name) -> BufferGeometry (바닥이 y = 0, 색은 꼭짓점 색)   |   MODEL_SIZE[name] = 크기 (m, 가장 긴 쪽)
-import * as THREE from 'three';
+import * as THREE from '../../lib/three/build/three.module.js';
 import { Parts, sph, cyl, cone, capsule, torus, tube, lathe, rbox, deform, flatBottom } from '../items/geo.js';
 
 const H = Math.PI / 2;
