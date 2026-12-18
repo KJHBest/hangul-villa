@@ -302,7 +302,9 @@ async function boot() {
     unlocked = true;
     A.unlock(); voice.unlock();
     const clips = Object.keys((voice.manifest && voice.manifest.clips) || {});
-    voice.preload(runner ? clips : chars.map((c) => (soundOf(c) || nameOf(c) || {}).id).filter(Boolean));      // 지금은 음성이 적어서 한꺼번에
+    // 처음에는 공통 음성(또박이의 말, 포무, 자모)만. 낱말과 음절 음성은 판을 시작할 때 그 판에 필요한 것만 받는다
+    // (533개를 한꺼번에 풀면 메모리 40MB 쯤: 아이패드 에어 2 같은 기기에서 버벅인다).
+    voice.preload(runner ? clips.filter((id) => /^(say|pomu|jamo)\//.test(id)) : chars.map((c) => (soundOf(c) || nameOf(c) || {}).id).filter(Boolean));
   }
   const urlLesson = () => { const f = URLP.get('lesson'); return f != null && Number.isFinite(+f) ? Math.max(0, +f) : null; };
   /** 판: index 번째 판부터 시작한다 (타이틀에서 고른 수준) */

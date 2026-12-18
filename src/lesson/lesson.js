@@ -216,7 +216,20 @@ export function createLessonRunner(ctx) {
   const PROBLEMS = { find, blend, name };
 
   // ---------------------------------------------------------------- 한 판
+  /** 이 판에 나올 음성 (판을 시작할 때 미리 받아 둔다: 낱말 음성은 판마다 필요한 것만) */
+  function clipsFor(def) {
+    const ids = new Set();
+    const ch = (c) => { const s = soundOf(c) || nameOf(c); if (s) ids.add(s.id); };
+    for (const p of def.problems) {
+      if (p.type === 'name') { ids.add(`word/${p.word}`); ids.add(`word/${p.word}/after`); for (const c of WORDS[p.word].text) ch(c); }
+      else { ch(p.target); if (p.type === 'blend') { const d = decompose(p.target); [d.cho, d.jung, d.jong].filter(Boolean).forEach(ch); } }
+      for (const c of p.others || []) ch(c);
+    }
+    return [...ids];
+  }
+
   function* lesson(def) {
+    voice.preload(clipsFor(def));
     const n = def.problems.length, results = [];
     state.lessonId = def.id; state.total = n; state.problem = -1; state.phase = 'intro';
     local.state.targetRadius = radius0;                 // 꿀꺽 타임에 커진 몸은 다음 판에서 원래대로
