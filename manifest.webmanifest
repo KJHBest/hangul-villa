@@ -1,0 +1,22 @@
+{
+  "name": "뿅! 한글빌라",
+  "short_name": "한글빌라",
+  "description": "말랑한 슬라임 포무와 글자를 꿀꺽하며 배우는 한글 놀이",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#2a1e18",
+  "theme_color": "#1a1410",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

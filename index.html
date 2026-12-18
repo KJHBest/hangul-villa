@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="한글빌라" />
+  <meta name="application-name" content="한글빌라" />
+  <meta name="theme-color" content="#1a1410" />
+  <meta name="description" content="말랑한 슬라임 포무와 글자를 꿀꺽하며 배우는 한글 놀이" />
+  <title>뿅! 한글빌라</title>
+  <!-- 홈 화면에 추가하면 앱처럼 열린다 (아이패드: Safari 공유 단추 → 홈 화면에 추가). 오프라인 저장(sw.js)은 배포본에만 들어간다: tools/build-dist.mjs -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // 가져온 모듈(집, 조명, 글자표)이 읽는 값: 맵은 빌라, 언어는 한국어로 고정한다. 모듈이 불리기 전에 정해야 한다.
+    globalThis.PCV_STAGE = 'villa';
+    window.PCV_LOCALE = 'ko';
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./lib/three/build/three.module.js", "three/addons/": "./lib/three/addons/" } }
+  </script>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="ui">
+    <div id="card" hidden><div id="card-letter"></div><div id="card-note"></div></div>
+    <div id="hint">글자 놀이터 · 글자에 닿으면 소리가 나요</div>
+  </div>
+  <button id="start" hidden aria-label="시작"><span class="start-play"></span><span class="start-text">시작</span></button>
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-title">뿅! <span>한글빌라</span></div>
+      <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+      <div class="loader-text" id="loader-text">문 여는 중…</div>
+    </div>
+  </div>
+  <div id="fatal" hidden></div>
+  <script type="module" src="src/main.js"></script>
+  <script>
+    // 오프라인 저장 (sw.js). 처음 열 때 모든 파일을 받아 두어, 홈 화면에 추가한 앱이 인터넷 없이도 열린다.
+    if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch((e) => console.warn('[sw]', e)));
+  </script>
+</body>
+</html>
